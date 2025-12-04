@@ -1,0 +1,21 @@
+# وابستگی‌های مورد نیاز برای bot_simple.py
+openai>=1.0.0
+python-dotenv>=1.0.0
+google-api-python-client>=2.160.0
+google-auth-oauthlib>=1.2.1
+google-auth-httplib2>=0.2.0
+
+# اختیاری - برای logging بهتر
+loguru>=0.7.0
+
+# برای نسخه صوتی (bot_voice_simple.py)
+requests>=2.31.0
+pygame>=2.5.0
+# PyAudio - باید جداگانه نصب شود:
+# Windows: pip install pipwin && pipwin install pyaudio
+# Linux: sudo apt-get install portaudio19-dev && pip install pyaudio
+# Mac: brew install portaudio && pip install pyaudio
+
+# برای نسخه Telegram (bot_telegram.py)
+python-telegram-bot>=20.0
+
